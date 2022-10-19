@@ -8,8 +8,8 @@ function App() {
   return (
     <div>
       <NavScrollExample />
-      <Category/>
-      <div className='flex-container'>
+      <Category />
+      <div className="flex-container">
         <Product />
         <Product />
       </div>

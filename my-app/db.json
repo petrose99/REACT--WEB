@@ -1,0 +1,26 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "title": "cat",
+      "desc": "a lonely cat",
+      "image" : "https://placekitten.com/640/360"
+    },
+    {
+      "id": 2,
+      "title": "dog",
+      "author": "cutie pie",
+      "image": "https://placebear.com/640/360"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "body": "some comment",
+      "postId": 1
+    }
+  ],
+  "profile": {
+    "name": "typicode"
+  }
+}
