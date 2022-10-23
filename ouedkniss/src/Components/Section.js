@@ -3,7 +3,7 @@ import Ads from './Adverts/Ads'
 
 export default function Section() {
   return (
-    <div class="ml-24 mr-24">
+    <div class="mx-5 md:mx-20">
         <Ads/>
     </div>
   )
