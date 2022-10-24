@@ -6,8 +6,8 @@ import Section from './Components/Section';
 function App() {
   return (
     <div>
-      <Navbar/>,
-      <Section></Section>
+      <Navbar/>
+      <Section/>
     </div>
   );
 }
