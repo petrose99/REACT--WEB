@@ -1,22 +1,17 @@
 import React from 'react'
-import Product from './Product'
+import Sponsored from './Sponsored'
 
-export default function ProductCateg(props) {
-    const prod = ["Sponsored","stores"]
+export default function ProductCateg() {
+    const prod = ["Sponsored", "stores", "Cars", "Equipment"]
+
+    
     return (
         <>
             <div>
                 <h4>{prod[0]}</h4>
+                <Sponsored />
             </div>
-            
-            <Product
-                title="bmw series 1 2010"
-                details= {[2010, "10000km","electric"]}
-                price = "M5000"
-                location =  "maseru"
-                image= "https://picsum.photos/id/1071/200/300"
-                date = "13 days ago"
-            />
+
         </>
     )
 }
